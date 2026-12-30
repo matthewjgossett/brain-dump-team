@@ -1165,7 +1165,7 @@ function updatePanel() {
     if (u.hook) { if (out) more.replaceChildren(el("div", { className: "row" }, [btn("Update now", () => api("/api/update", { go: true }).then(() => toast("Updating. Give it two minutes, then reload.", 6000)).catch(oops))])); return; }
     const h = el("input", { className: "ta", type: "password", autocomplete: "off", placeholder: "Paste the deploy hook address" });
     more.replaceChildren(
-      el("p", { className: "hint", textContent: "To update with one tap from here, do this once: in Cloudflare open this Worker, then Settings, Builds, Deploy Hooks. Create one for the main branch and paste its address below." }),
+      el("p", { className: "hint", textContent: "To update with one tap from here, do this once: in Cloudflare open this Worker, then Settings, Builds, Deploy Hooks. Add one for the main branch, click its address once to copy it, and paste it below." }),
       h, el("div", { className: "row" }, [btn("Save", () => api("/api/update", { hook: h.value }).then(() => { toast("Saved"); p.replaceWith(updatePanel()); }).catch(oops)),
         el("a", { className: "link", textContent: "Open Cloudflare", href: "https://dash.cloudflare.com/?to=/:account/workers-and-pages", target: "_blank", rel: "noopener noreferrer" })]));
   }).catch(() => { st.textContent = "Couldn't check for updates."; });
