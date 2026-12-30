@@ -1,0 +1,20 @@
+{
+  "name": "brain-dump",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A voice-friendly brain dump that sorts itself, with private notes and shared boards for small teams.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "node update.mjs && wrangler deploy",
+    "test": "node --test --experimental-sqlite test.mjs"
+  },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "SETUP_PASSWORD": { "description": "Make up a password of 8 or more characters. You type it once to set up Brain Dump, and again if you ever lose your link." },
+      "DB": { "description": "Where the notes are kept. Leave this as it is." },
+      "AI": { "description": "Cloudflare's free built-in AI, which sorts the notes. Leave this as it is." }
+    }
+  }
+}

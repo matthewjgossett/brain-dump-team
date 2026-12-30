@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Brain Dump</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<textarea id="t" rows="3" placeholder="What's on your mind?" autofocus></textarea>
+<div class="row">
+  <button id="save" class="pri">Save note</button>
+  <button id="mic">Speak</button>
+</div>
+<div class="row">
+  <button id="sel">Save selection</button>
+  <button id="page">Save this page</button>
+</div>
+<div id="prev" hidden>
+  <img id="pimg" alt="">
+  <div id="ptitle"></div>
+  <div id="pmeta"></div>
+  <p class="hint">Saving a page sends its text to be summarized into one short note, with a link back.</p>
+  <div class="row"><button id="send" class="pri">Send page</button><button id="cancel">Cancel</button></div>
+</div>
+<div id="msg"></div>
+<a id="open" href="#">Open Brain Dump</a>
+<script src="lib.js"></script><script src="popup.js"></script>
+</body></html>
