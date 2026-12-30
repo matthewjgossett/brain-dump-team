@@ -11,7 +11,7 @@ You need a free [Cloudflare](https://dash.cloudflare.com/sign-up) account and a 
 1. Click this button and sign in.
 
    [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/matthewjgossett/brain-dump-team)
-2. Connect GitHub when it asks. Make your copy private if it offers the choice.
+2. At the top, click **New GitHub connection** and approve it. If you then land on a page called "Select a repository", that's the wrong page: come back here and click the button again. Choose your GitHub name under **Git account** and tick **Create private Git repository**.
 3. For **SETUP_PASSWORD**, replace the sample with a password you make up (8 or more characters). Save it somewhere safe. Leave everything else as it is and click deploy.
 4. When it finishes, open the address it gives you, ending in `workers.dev`. Enter your name and the setup password.
 5. Go to **Settings > People, reminders, my link** and tap **Copy an invite link**. Make one for each person. Each link works once, for 7 days.
